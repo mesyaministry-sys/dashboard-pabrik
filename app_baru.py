@@ -108,7 +108,7 @@ with st.sidebar:
         "SEPTEMBER": "17_pezGi3WJQwTSj_vmzs09RzZZR8oF8O1djGLdFx5DQ",
         "OCTOBER": "1qKmzahwZaeLq5m9mW0eZxea0MuBNFZ5efkj-2jzdCl4",
         "NOVEMBER": "1vNjoBpkxbGEQC1Uj9XAa8qjcrs0ZeFi7rJUbPJRlnHE", 
-        "DECEMBER": ""
+        "DECEMBER": "1WvkPsEo22qIJisAs1AOKqQLqovuTr2zbVwfxkGhUGmI",
     }
 
     bulan_map = { "JANUARY": 1, "FEBRUARY": 2, "MARCH": 3, "APRIL": 4, "MAY": 5, "JUNE": 6, "JULY": 7, "AUGUST": 8, "SEPTEMBER": 9, "OCTOBER": 10, "NOVEMBER": 11, "DECEMBER": 12 }
